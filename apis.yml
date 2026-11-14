@@ -36,7 +36,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/corva-ai.png
 type: Index
@@ -1244,7 +1244,7 @@ apis:
   humanURL: https://dc-docs.corva.ai/docs/API/API%20Reference/platform-api
   baseURL: https://api.corva.ai
   tags:
-  - Project Files
+  - Project files
   tags_raw:
   - ProjectFiles
   properties:
@@ -1928,6 +1928,14 @@ common:
   url: asyncapi/corva-ai-event-surface.yml
 - type: X-WellKnownProbe
   url: well-known/corva-ai-well-known.yml
+- type: UsageTerms
+  url: terms/corva-ai-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/corva-ai-privacy-policy.yml
+- type: Eligibility
+  url: eligibility/corva-ai-eligibility.yml
+- type: DataLicense
+  url: data-license/corva-ai-data-license.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com
