@@ -74,6 +74,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/corva-ai-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
@@ -83,7 +86,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -150,6 +153,12 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/corva-ai-lifecycle.yml:
@@ -451,10 +460,289 @@ artifacts:
   openapi/corva-ai-workflows-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/corva-ai-abilitycheck-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alert-definitions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alert-groups-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alert-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alertrbac-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alerts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-alerttags-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-api-key-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-app-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appassets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appconnection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appdatasets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-apperroralert-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-applogs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-apppurchases-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appreviews-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appruns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-apps-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appschedule-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appsettingstemplates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstorearticles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstoretemplates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstoretemplatesections-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstream-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstreamtemplate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appstreamtemplateapp-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-apptypes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-appusage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-assets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-audit-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-audits-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-authenticationplatforms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-blacklisteddatasets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-columnmappertemplatechannels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-columnmappertemplaterules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-columnmappertemplates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-company-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-competitoranalysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-countries-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-dashboardappannotations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-dashboards-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/corva-ai-data-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/corva-ai-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-data-export-app-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-datasets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-datasettypes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-documents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-edrproviders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-event-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-feed-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-files-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-fracfleetcontracts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-goals-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-interventionunitevents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-interventionunitreruns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-interventionunits-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-legacy-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-messageproducer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-notification-policies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-packagereviews-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-padfracfleets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-partialwellrerunappprogresses-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-partialwellreruns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-picklists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/corva-ai-platform-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-platformsubscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-product-subscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-projectfiles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-projectfolders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-projects-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-provisioningsubscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-purchasesubscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-registered-models-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-revoltchat-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-search-suggestions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-security-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-signedurl-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-subscriptionfeatures-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-task-schedules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-tasks-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-tiers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-tool-ordering-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-typewells-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-usage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-well-plan-checklists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-well-planning-dashboards-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-well-plans-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-wellcache-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-welldrilloutunitruns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-wellview-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-workflowroles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/corva-ai-workflows-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/corva-ai-packages.yml:
